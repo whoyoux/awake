@@ -43,11 +43,12 @@ GitHub Releases.
   General > Login Items).
 - `Awake/MenuContentView.swift`: the panel. It is a window-style
   `MenuBarExtra` so the timers update live while it is open.
-- `Awake/AppIcon.icon`: the app icon as an Icon Composer bundle (espresso
-  gradient fill + cup artwork layer). Xcode builds the Liquid Glass icon for
-  macOS 26+ and `AppIcon.icns` for older systems from it. The cup artwork
-  was generated once with an image model (gpt-image-1); to change it, edit
-  the bundle in Xcode's Icon Composer.
+- `Awake/AppIcon.icon`: the app icon, an energy drink can on graphite, one
+  family with the owner's other apps (29 Dec 2026). Xcode builds the icon with
+  all system looks for macOS 26+ and `AppIcon.icns` for older systems from
+  it. It is made with [Better IconKit](https://github.com/whoyoux/better-iconkit):
+  in that repository run `better-iconkit export
+  examples/graphite/icons/awake.svg --out out --for apple`.
 
 ## Building and checking
 

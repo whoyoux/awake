@@ -1,7 +1,7 @@
 import AppKit
 
 /// Menu bar icons. Off is a monochrome template image like the other menu
-/// bar items; on is a steaming cup in orange (the app icon's espresso
+/// bar items; on is a steaming cup in orange (the app icon's accent
 /// colour), so the state is visible at a glance. A coloured image has to be
 /// a non-template NSImage, because the menu bar tints template images.
 enum MenuBarIcon {
