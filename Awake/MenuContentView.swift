@@ -7,7 +7,7 @@ struct MenuContentView: View {
     let controller: AwakeController
     let loginItem: LoginItem
 
-    /// The espresso orange of the app icon and the "on" menu bar icon.
+    /// The orange of the app icon and the "on" menu bar icon.
     static let accent = Color(nsColor: .systemOrange)
 
     var body: some View {
